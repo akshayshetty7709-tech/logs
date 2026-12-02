@@ -1,0 +1,545 @@
+[Nest] 1  - 12/02/2026, 7:30:19 AM     LOG [NestFactory] Starting Nest application...
+env { port: '5432' }
+[Nest] 1  - 12/02/2026, 7:30:20 AM     LOG [InstanceLoader] TypeOrmModule dependencies initialized +1050ms
+[Nest] 1  - 12/02/2026, 7:30:20 AM     LOG [InstanceLoader] KafkaModule dependencies initialized +0ms
+[Nest] 1  - 12/02/2026, 7:30:20 AM     LOG [InstanceLoader] ConfigHostModule dependencies initialized +1ms
+[Nest] 1  - 12/02/2026, 7:30:20 AM     LOG [InstanceLoader] AppModule dependencies initialized +32ms
+[Nest] 1  - 12/02/2026, 7:30:20 AM     LOG [InstanceLoader] ConfigModule dependencies initialized +0ms
+[Nest] 1  - 12/02/2026, 7:30:22 AM     LOG [InstanceLoader] TypeOrmCoreModule dependencies initialized +2450ms
+[Nest] 1  - 12/02/2026, 7:30:22 AM     LOG [InstanceLoader] TypeOrmModule dependencies initialized +6ms
+[Nest] 1  - 12/02/2026, 7:30:22 AM     LOG [InstanceLoader] TenantModule dependencies initialized +10ms
+[Nest] 1  - 12/02/2026, 7:30:22 AM     LOG [RoutesResolver] AppController {/}: +103ms
+[Nest] 1  - 12/02/2026, 7:30:22 AM     LOG [RouterExplorer] Mapped {/health, GET} route +33ms
+[Nest] 1  - 12/02/2026, 7:30:22 AM     LOG [RoutesResolver] TenantController {/}: +17ms
+[Nest] 1  - 12/02/2026, 7:30:22 AM     LOG [RouterExplorer] Mapped {/platform/dashboard-metrics, GET} route +8ms
+[Nest] 1  - 12/02/2026, 7:30:22 AM     LOG [RouterExplorer] Mapped {/platform/system-health, GET} route +5ms
+[Nest] 1  - 12/02/2026, 7:30:22 AM     LOG [RouterExplorer] Mapped {/platform/maintenance, GET} route +13ms
+[Nest] 1  - 12/02/2026, 7:30:22 AM     LOG [RouterExplorer] Mapped {/platform/maintenance, POST} route +1ms
+[Nest] 1  - 12/02/2026, 7:30:22 AM     LOG [RouterExplorer] Mapped {/platform/settings, GET} route +1ms
+[Nest] 1  - 12/02/2026, 7:30:22 AM     LOG [RouterExplorer] Mapped {/platform/settings, POST} route +0ms
+[Nest] 1  - 12/02/2026, 7:30:22 AM     LOG [RouterExplorer] Mapped {/, GET} route +16ms
+[Nest] 1  - 12/02/2026, 7:30:22 AM     LOG [RouterExplorer] Mapped {/stats, GET} route +16ms
+[Nest] 1  - 12/02/2026, 7:30:22 AM     LOG [RouterExplorer] Mapped {/create, POST} route +1ms
+[Nest] 1  - 12/02/2026, 7:30:22 AM     LOG [RouterExplorer] Mapped {/domain/:domain, GET} route +16ms
+[Nest] 1  - 12/02/2026, 7:30:22 AM     LOG [RouterExplorer] Mapped {/preferences, GET} route +4ms
+[Nest] 1  - 12/02/2026, 7:30:22 AM     LOG [RouterExplorer] Mapped {/settings/preferences, GET} route +4ms
+[Nest] 1  - 12/02/2026, 7:30:22 AM     LOG [RouterExplorer] Mapped {/preferences, PATCH} route +11ms
+[Nest] 1  - 12/02/2026, 7:30:22 AM     LOG [RouterExplorer] Mapped {/settings/preferences, PATCH} route +0ms
+[Nest] 1  - 12/02/2026, 7:30:22 AM     LOG [RouterExplorer] Mapped {/preferences, POST} route +1ms
+[Nest] 1  - 12/02/2026, 7:30:22 AM     LOG [RouterExplorer] Mapped {/settings/preferences, POST} route +0ms
+[Nest] 1  - 12/02/2026, 7:30:22 AM     LOG [RouterExplorer] Mapped {/:tenantId, GET} route +0ms
+[Nest] 1  - 12/02/2026, 7:30:22 AM     LOG [RouterExplorer] Mapped {/:tenantId/database, GET} route +0ms
+[Nest] 1  - 12/02/2026, 7:30:22 AM     LOG [RouterExplorer] Mapped {/:tenantId, PATCH} route +20ms
+[Nest] 1  - 12/02/2026, 7:30:22 AM     LOG [RouterExplorer] Mapped {/:tenantId/status, PATCH} route +2ms
+[Nest] 1  - 12/02/2026, 7:30:22 AM     LOG [RouterExplorer] Mapped {/:tenantId, DELETE} route +16ms
+{"level":"WARN","timestamp":"2026-12-02T07:30:22.994Z","logger":"kafkajs","message":"KafkaJS v2.0.0 switched default partitioner. To retain the same partitioning behavior as in previous versions, create the producer with the option \"createPartitioner: Partitioners.LegacyPartitioner\". See the migration guide at https://kafka.js.org/docs/migration-guide-v2.0.0#producer-new-default-partitioner for details. Silence this warning by setting the environment variable \"KAFKAJS_NO_PARTITIONER_WARNING=1\""}
+{"level":"ERROR","timestamp":"2026-12-02T07:30:23.081Z","logger":"kafkajs","message":"[Connection] Connection error: connect ECONNREFUSED 172.18.0.5:9092","broker":"kafka:9092","clientId":"tenant-service","stack":"Error: connect ECONNREFUSED 172.18.0.5:9092\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1638:16)"}
+{"level":"ERROR","timestamp":"2026-12-02T07:30:23.086Z","logger":"kafkajs","message":"[BrokerPool] Failed to connect to seed broker, trying another broker from the list: Connection error: connect ECONNREFUSED 172.18.0.5:9092","retryCount":0,"retryTime":347}
+{"level":"ERROR","timestamp":"2026-12-02T07:30:23.464Z","logger":"kafkajs","message":"[Connection] Connection error: connect ECONNREFUSED 172.18.0.5:9092","broker":"kafka:9092","clientId":"tenant-service","stack":"Error: connect ECONNREFUSED 172.18.0.5:9092\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1638:16)"}
+{"level":"ERROR","timestamp":"2026-12-02T07:30:23.465Z","logger":"kafkajs","message":"[BrokerPool] Failed to connect to seed broker, trying another broker from the list: Connection error: connect ECONNREFUSED 172.18.0.5:9092","retryCount":1,"retryTime":830}
+{"level":"ERROR","timestamp":"2026-12-02T07:30:24.305Z","logger":"kafkajs","message":"[Connection] Connection error: connect ECONNREFUSED 172.18.0.5:9092","broker":"kafka:9092","clientId":"tenant-service","stack":"Error: connect ECONNREFUSED 172.18.0.5:9092\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1638:16)"}
+{"level":"ERROR","timestamp":"2026-12-02T07:30:24.308Z","logger":"kafkajs","message":"[BrokerPool] Failed to connect to seed broker, trying another broker from the list: Connection error: connect ECONNREFUSED 172.18.0.5:9092","retryCount":2,"retryTime":1584}
+{"level":"ERROR","timestamp":"2026-12-02T07:30:25.894Z","logger":"kafkajs","message":"[Connection] Connection error: connect ECONNREFUSED 172.18.0.5:9092","broker":"kafka:9092","clientId":"tenant-service","stack":"Error: connect ECONNREFUSED 172.18.0.5:9092\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1638:16)"}
+{"level":"ERROR","timestamp":"2026-12-02T07:30:25.909Z","logger":"kafkajs","message":"[BrokerPool] Failed to connect to seed broker, trying another broker from the list: Connection error: connect ECONNREFUSED 172.18.0.5:9092","retryCount":3,"retryTime":2596}
+{"level":"ERROR","timestamp":"2026-12-02T07:30:28.517Z","logger":"kafkajs","message":"[Connection] Connection error: connect ECONNREFUSED 172.18.0.5:9092","broker":"kafka:9092","clientId":"tenant-service","stack":"Error: connect ECONNREFUSED 172.18.0.5:9092\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1638:16)"}
+{"level":"ERROR","timestamp":"2026-12-02T07:30:28.520Z","logger":"kafkajs","message":"[BrokerPool] Failed to connect to seed broker, trying another broker from the list: Connection error: connect ECONNREFUSED 172.18.0.5:9092","retryCount":4,"retryTime":5910}
+{"level":"ERROR","timestamp":"2026-12-02T07:30:34.444Z","logger":"kafkajs","message":"[Connection] Connection error: connect ECONNREFUSED 172.18.0.5:9092","broker":"kafka:9092","clientId":"tenant-service","stack":"Error: connect ECONNREFUSED 172.18.0.5:9092\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1638:16)"}
+{"level":"ERROR","timestamp":"2026-12-02T07:30:34.447Z","logger":"kafkajs","message":"[BrokerPool] Failed to connect to seed broker, trying another broker from the list: Connection error: connect ECONNREFUSED 172.18.0.5:9092","retryCount":5,"retryTime":12482}
+node:internal/process/promises:394
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+KafkaJSNonRetriableError
+  Caused by: KafkaJSConnectionError: Connection error: connect ECONNREFUSED 172.18.0.5:9092
+    at Socket.onError (/app/node_modules/kafkajs/src/network/connection.js:210:23)
+    ... 3 lines matching cause stack trace ...
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  name: 'KafkaJSNumberOfRetriesExceeded',
+  retriable: false,
+  helpUrl: undefined,
+  retryCount: 5,
+  retryTime: 12482,
+  [cause]: KafkaJSConnectionError: Connection error: connect ECONNREFUSED 172.18.0.5:9092
+      at Socket.onError (/app/node_modules/kafkajs/src/network/connection.js:210:23)
+      at Socket.emit (node:events:519:28)
+      at emitErrorNT (node:internal/streams/destroy:170:8)
+      at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+      at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+    retriable: true,
+    helpUrl: undefined,
+    broker: 'kafka:9092',
+    code: 'ECONNREFUSED',
+    [cause]: undefined
+  }
+}
+
+Node.js v22.23.5
+[Nest] 1  - 12/02/2026, 7:30:40 AM     LOG [NestFactory] Starting Nest application...
+env { port: '5432' }
+[Nest] 1  - 12/02/2026, 7:30:41 AM     LOG [InstanceLoader] TypeOrmModule dependencies initialized +301ms
+[Nest] 1  - 12/02/2026, 7:30:41 AM     LOG [InstanceLoader] KafkaModule dependencies initialized +3ms
+[Nest] 1  - 12/02/2026, 7:30:41 AM     LOG [InstanceLoader] ConfigHostModule dependencies initialized +1ms
+[Nest] 1  - 12/02/2026, 7:30:41 AM     LOG [InstanceLoader] AppModule dependencies initialized +3ms
+[Nest] 1  - 12/02/2026, 7:30:41 AM     LOG [InstanceLoader] ConfigModule dependencies initialized +0ms
+[Nest] 1  - 12/02/2026, 7:30:41 AM     LOG [InstanceLoader] TypeOrmCoreModule dependencies initialized +715ms
+[Nest] 1  - 12/02/2026, 7:30:41 AM     LOG [InstanceLoader] TypeOrmModule dependencies initialized +2ms
+[Nest] 1  - 12/02/2026, 7:30:41 AM     LOG [InstanceLoader] TenantModule dependencies initialized +2ms
+[Nest] 1  - 12/02/2026, 7:30:41 AM     LOG [RoutesResolver] AppController {/}: +27ms
+[Nest] 1  - 12/02/2026, 7:30:41 AM     LOG [RouterExplorer] Mapped {/health, GET} route +16ms
+[Nest] 1  - 12/02/2026, 7:30:41 AM     LOG [RoutesResolver] TenantController {/}: +4ms
+[Nest] 1  - 12/02/2026, 7:30:41 AM     LOG [RouterExplorer] Mapped {/platform/dashboard-metrics, GET} route +1ms
+[Nest] 1  - 12/02/2026, 7:30:41 AM     LOG [RouterExplorer] Mapped {/platform/system-health, GET} route +5ms
+[Nest] 1  - 12/02/2026, 7:30:41 AM     LOG [RouterExplorer] Mapped {/platform/maintenance, GET} route +0ms
+[Nest] 1  - 12/02/2026, 7:30:41 AM     LOG [RouterExplorer] Mapped {/platform/maintenance, POST} route +1ms
+[Nest] 1  - 12/02/2026, 7:30:41 AM     LOG [RouterExplorer] Mapped {/platform/settings, GET} route +5ms
+[Nest] 1  - 12/02/2026, 7:30:41 AM     LOG [RouterExplorer] Mapped {/platform/settings, POST} route +1ms
+[Nest] 1  - 12/02/2026, 7:30:41 AM     LOG [RouterExplorer] Mapped {/, GET} route +5ms
+[Nest] 1  - 12/02/2026, 7:30:41 AM     LOG [RouterExplorer] Mapped {/stats, GET} route +1ms
+[Nest] 1  - 12/02/2026, 7:30:41 AM     LOG [RouterExplorer] Mapped {/create, POST} route +3ms
+[Nest] 1  - 12/02/2026, 7:30:41 AM     LOG [RouterExplorer] Mapped {/domain/:domain, GET} route +4ms
+[Nest] 1  - 12/02/2026, 7:30:41 AM     LOG [RouterExplorer] Mapped {/preferences, GET} route +1ms
+[Nest] 1  - 12/02/2026, 7:30:41 AM     LOG [RouterExplorer] Mapped {/settings/preferences, GET} route +3ms
+[Nest] 1  - 12/02/2026, 7:30:41 AM     LOG [RouterExplorer] Mapped {/preferences, PATCH} route +0ms
+[Nest] 1  - 12/02/2026, 7:30:41 AM     LOG [RouterExplorer] Mapped {/settings/preferences, PATCH} route +1ms
+[Nest] 1  - 12/02/2026, 7:30:41 AM     LOG [RouterExplorer] Mapped {/preferences, POST} route +2ms
+[Nest] 1  - 12/02/2026, 7:30:41 AM     LOG [RouterExplorer] Mapped {/settings/preferences, POST} route +3ms
+[Nest] 1  - 12/02/2026, 7:30:41 AM     LOG [RouterExplorer] Mapped {/:tenantId, GET} route +0ms
+[Nest] 1  - 12/02/2026, 7:30:41 AM     LOG [RouterExplorer] Mapped {/:tenantId/database, GET} route +1ms
+[Nest] 1  - 12/02/2026, 7:30:41 AM     LOG [RouterExplorer] Mapped {/:tenantId, PATCH} route +4ms
+[Nest] 1  - 12/02/2026, 7:30:41 AM     LOG [RouterExplorer] Mapped {/:tenantId/status, PATCH} route +6ms
+[Nest] 1  - 12/02/2026, 7:30:41 AM     LOG [RouterExplorer] Mapped {/:tenantId, DELETE} route +3ms
+{"level":"WARN","timestamp":"2026-12-02T07:30:41.863Z","logger":"kafkajs","message":"KafkaJS v2.0.0 switched default partitioner. To retain the same partitioning behavior as in previous versions, create the producer with the option \"createPartitioner: Partitioners.LegacyPartitioner\". See the migration guide at https://kafka.js.org/docs/migration-guide-v2.0.0#producer-new-default-partitioner for details. Silence this warning by setting the environment variable \"KAFKAJS_NO_PARTITIONER_WARNING=1\""}
+{"level":"ERROR","timestamp":"2026-12-02T07:30:41.888Z","logger":"kafkajs","message":"[Connection] Connection error: connect ECONNREFUSED 172.18.0.5:9092","broker":"kafka:9092","clientId":"tenant-service","stack":"Error: connect ECONNREFUSED 172.18.0.5:9092\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1638:16)"}
+{"level":"ERROR","timestamp":"2026-12-02T07:30:41.895Z","logger":"kafkajs","message":"[BrokerPool] Failed to connect to seed broker, trying another broker from the list: Connection error: connect ECONNREFUSED 172.18.0.5:9092","retryCount":0,"retryTime":274}
+{"level":"ERROR","timestamp":"2026-12-02T07:30:42.174Z","logger":"kafkajs","message":"[Connection] Connection error: connect ECONNREFUSED 172.18.0.5:9092","broker":"kafka:9092","clientId":"tenant-service","stack":"Error: connect ECONNREFUSED 172.18.0.5:9092\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1638:16)"}
+{"level":"ERROR","timestamp":"2026-12-02T07:30:42.180Z","logger":"kafkajs","message":"[BrokerPool] Failed to connect to seed broker, trying another broker from the list: Connection error: connect ECONNREFUSED 172.18.0.5:9092","retryCount":1,"retryTime":622}
+{"level":"ERROR","timestamp":"2026-12-02T07:30:42.806Z","logger":"kafkajs","message":"[Connection] Connection error: connect ECONNREFUSED 172.18.0.5:9092","broker":"kafka:9092","clientId":"tenant-service","stack":"Error: connect ECONNREFUSED 172.18.0.5:9092\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1638:16)"}
+{"level":"ERROR","timestamp":"2026-12-02T07:30:42.810Z","logger":"kafkajs","message":"[BrokerPool] Failed to connect to seed broker, trying another broker from the list: Connection error: connect ECONNREFUSED 172.18.0.5:9092","retryCount":2,"retryTime":1168}
+{"level":"ERROR","timestamp":"2026-12-02T07:30:43.983Z","logger":"kafkajs","message":"[Connection] Connection error: connect ECONNREFUSED 172.18.0.5:9092","broker":"kafka:9092","clientId":"tenant-service","stack":"Error: connect ECONNREFUSED 172.18.0.5:9092\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1638:16)"}
+{"level":"ERROR","timestamp":"2026-12-02T07:30:43.984Z","logger":"kafkajs","message":"[BrokerPool] Failed to connect to seed broker, trying another broker from the list: Connection error: connect ECONNREFUSED 172.18.0.5:9092","retryCount":3,"retryTime":2174}
+{"level":"ERROR","timestamp":"2026-12-02T07:30:46.164Z","logger":"kafkajs","message":"[Connection] Connection error: connect ECONNREFUSED 172.18.0.5:9092","broker":"kafka:9092","clientId":"tenant-service","stack":"Error: connect ECONNREFUSED 172.18.0.5:9092\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1638:16)"}
+{"level":"ERROR","timestamp":"2026-12-02T07:30:46.165Z","logger":"kafkajs","message":"[BrokerPool] Failed to connect to seed broker, trying another broker from the list: Connection error: connect ECONNREFUSED 172.18.0.5:9092","retryCount":4,"retryTime":4026}
+{"level":"ERROR","timestamp":"2026-12-02T07:30:50.197Z","logger":"kafkajs","message":"[Connection] Connection error: connect ECONNREFUSED 172.18.0.5:9092","broker":"kafka:9092","clientId":"tenant-service","stack":"Error: connect ECONNREFUSED 172.18.0.5:9092\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1638:16)"}
+{"level":"ERROR","timestamp":"2026-12-02T07:30:50.197Z","logger":"kafkajs","message":"[BrokerPool] Failed to connect to seed broker, trying another broker from the list: Connection error: connect ECONNREFUSED 172.18.0.5:9092","retryCount":5,"retryTime":7852}
+node:internal/process/promises:394
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+KafkaJSNonRetriableError
+  Caused by: KafkaJSConnectionError: Connection error: connect ECONNREFUSED 172.18.0.5:9092
+    at Socket.onError (/app/node_modules/kafkajs/src/network/connection.js:210:23)
+    ... 3 lines matching cause stack trace ...
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  name: 'KafkaJSNumberOfRetriesExceeded',
+  retriable: false,
+  helpUrl: undefined,
+  retryCount: 5,
+  retryTime: 7852,
+  [cause]: KafkaJSConnectionError: Connection error: connect ECONNREFUSED 172.18.0.5:9092
+      at Socket.onError (/app/node_modules/kafkajs/src/network/connection.js:210:23)
+      at Socket.emit (node:events:519:28)
+      at emitErrorNT (node:internal/streams/destroy:170:8)
+      at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+      at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+    retriable: true,
+    helpUrl: undefined,
+    broker: 'kafka:9092',
+    code: 'ECONNREFUSED',
+    [cause]: undefined
+  }
+}
+
+Node.js v22.23.5
+[Nest] 1  - 12/02/2026, 7:30:55 AM     LOG [NestFactory] Starting Nest application...
+env { port: '5432' }
+[Nest] 1  - 12/02/2026, 7:30:55 AM     LOG [InstanceLoader] TypeOrmModule dependencies initialized +233ms
+[Nest] 1  - 12/02/2026, 7:30:56 AM     LOG [InstanceLoader] KafkaModule dependencies initialized +0ms
+[Nest] 1  - 12/02/2026, 7:30:56 AM     LOG [InstanceLoader] ConfigHostModule dependencies initialized +0ms
+[Nest] 1  - 12/02/2026, 7:30:56 AM     LOG [InstanceLoader] AppModule dependencies initialized +1ms
+[Nest] 1  - 12/02/2026, 7:30:56 AM     LOG [InstanceLoader] ConfigModule dependencies initialized +0ms
+[Nest] 1  - 12/02/2026, 7:30:56 AM     LOG [InstanceLoader] TypeOrmCoreModule dependencies initialized +676ms
+[Nest] 1  - 12/02/2026, 7:30:56 AM     LOG [InstanceLoader] TypeOrmModule dependencies initialized +1ms
+[Nest] 1  - 12/02/2026, 7:30:56 AM     LOG [InstanceLoader] TenantModule dependencies initialized +3ms
+[Nest] 1  - 12/02/2026, 7:30:56 AM     LOG [RoutesResolver] AppController {/}: +59ms
+[Nest] 1  - 12/02/2026, 7:30:56 AM     LOG [RouterExplorer] Mapped {/health, GET} route +29ms
+[Nest] 1  - 12/02/2026, 7:30:56 AM     LOG [RoutesResolver] TenantController {/}: +0ms
+[Nest] 1  - 12/02/2026, 7:30:56 AM     LOG [RouterExplorer] Mapped {/platform/dashboard-metrics, GET} route +7ms
+[Nest] 1  - 12/02/2026, 7:30:56 AM     LOG [RouterExplorer] Mapped {/platform/system-health, GET} route +4ms
+[Nest] 1  - 12/02/2026, 7:30:56 AM     LOG [RouterExplorer] Mapped {/platform/maintenance, GET} route +1ms
+[Nest] 1  - 12/02/2026, 7:30:56 AM     LOG [RouterExplorer] Mapped {/platform/maintenance, POST} route +4ms
+[Nest] 1  - 12/02/2026, 7:30:56 AM     LOG [RouterExplorer] Mapped {/platform/settings, GET} route +1ms
+[Nest] 1  - 12/02/2026, 7:30:56 AM     LOG [RouterExplorer] Mapped {/platform/settings, POST} route +4ms
+[Nest] 1  - 12/02/2026, 7:30:56 AM     LOG [RouterExplorer] Mapped {/, GET} route +1ms
+[Nest] 1  - 12/02/2026, 7:30:56 AM     LOG [RouterExplorer] Mapped {/stats, GET} route +4ms
+[Nest] 1  - 12/02/2026, 7:30:56 AM     LOG [RouterExplorer] Mapped {/create, POST} route +1ms
+[Nest] 1  - 12/02/2026, 7:30:56 AM     LOG [RouterExplorer] Mapped {/domain/:domain, GET} route +5ms
+[Nest] 1  - 12/02/2026, 7:30:56 AM     LOG [RouterExplorer] Mapped {/preferences, GET} route +4ms
+[Nest] 1  - 12/02/2026, 7:30:56 AM     LOG [RouterExplorer] Mapped {/settings/preferences, GET} route +0ms
+[Nest] 1  - 12/02/2026, 7:30:56 AM     LOG [RouterExplorer] Mapped {/preferences, PATCH} route +1ms
+[Nest] 1  - 12/02/2026, 7:30:56 AM     LOG [RouterExplorer] Mapped {/settings/preferences, PATCH} route +0ms
+[Nest] 1  - 12/02/2026, 7:30:56 AM     LOG [RouterExplorer] Mapped {/preferences, POST} route +0ms
+[Nest] 1  - 12/02/2026, 7:30:56 AM     LOG [RouterExplorer] Mapped {/settings/preferences, POST} route +5ms
+[Nest] 1  - 12/02/2026, 7:30:56 AM     LOG [RouterExplorer] Mapped {/:tenantId, GET} route +0ms
+[Nest] 1  - 12/02/2026, 7:30:56 AM     LOG [RouterExplorer] Mapped {/:tenantId/database, GET} route +1ms
+[Nest] 1  - 12/02/2026, 7:30:56 AM     LOG [RouterExplorer] Mapped {/:tenantId, PATCH} route +2ms
+[Nest] 1  - 12/02/2026, 7:30:56 AM     LOG [RouterExplorer] Mapped {/:tenantId/status, PATCH} route +1ms
+[Nest] 1  - 12/02/2026, 7:30:56 AM     LOG [RouterExplorer] Mapped {/:tenantId, DELETE} route +0ms
+{"level":"WARN","timestamp":"2026-12-02T07:30:56.825Z","logger":"kafkajs","message":"KafkaJS v2.0.0 switched default partitioner. To retain the same partitioning behavior as in previous versions, create the producer with the option \"createPartitioner: Partitioners.LegacyPartitioner\". See the migration guide at https://kafka.js.org/docs/migration-guide-v2.0.0#producer-new-default-partitioner for details. Silence this warning by setting the environment variable \"KAFKAJS_NO_PARTITIONER_WARNING=1\""}
+Kafka producer connected
+[Nest] 1  - 12/02/2026, 7:30:57 AM     LOG [NestApplication] Nest application successfully started +531ms
+Tenant service is listening on port 3010
+[Nest] 1  - 12/02/2026, 7:30:57 AM     LOG [ServerKafka] INFO [Consumer] Starting {"timestamp":"2026-12-02T07:30:57.454Z","logger":"kafkajs","groupId":"tenant-consumer-server"}
+[Nest] 1  - 12/02/2026, 7:30:57 AM   ERROR [ServerKafka] ERROR [Connection] Response GroupCoordinator(key: 10, version: 2) {"timestamp":"2026-12-02T07:30:57.528Z","logger":"kafkajs","broker":"kafka:9092","clientId":"tenant-service-server","error":"The group coordinator is not available","correlationId":2,"size":55}
+[Nest] 1  - 12/02/2026, 7:30:57 AM   ERROR [ServerKafka] ERROR [Connection] Response GroupCoordinator(key: 10, version: 2) {"timestamp":"2026-12-02T07:30:57.959Z","logger":"kafkajs","broker":"kafka:9092","clientId":"tenant-service-server","error":"The group coordinator is not available","correlationId":3,"size":55}
+[Nest] 1  - 12/02/2026, 7:30:58 AM   ERROR [ServerKafka] ERROR [Connection] Response GroupCoordinator(key: 10, version: 2) {"timestamp":"2026-12-02T07:30:58.591Z","logger":"kafkajs","broker":"kafka:9092","clientId":"tenant-service-server","error":"The group coordinator is not available","correlationId":4,"size":55}
+[Nest] 1  - 12/02/2026, 7:30:59 AM   ERROR [ServerKafka] ERROR [Connection] Response GroupCoordinator(key: 10, version: 2) {"timestamp":"2026-12-02T07:30:59.637Z","logger":"kafkajs","broker":"kafka:9092","clientId":"tenant-service-server","error":"The group coordinator is not available","correlationId":5,"size":55}
+[Nest] 1  - 12/02/2026, 7:31:05 AM     LOG [ServerKafka] INFO [ConsumerGroup] Consumer has joined the group {"timestamp":"2026-12-02T07:31:05.272Z","logger":"kafkajs","groupId":"tenant-consumer-server","memberId":"tenant-service-server-043a82e9-2cc9-4fd1-85a7-753fd9abf0ac","leaderId":"tenant-service-server-043a82e9-2cc9-4fd1-85a7-753fd9abf0ac","isLeader":true,"memberAssignment":{},"groupProtocol":"RoundRobinAssigner","duration":7802}
+[Nest] 1  - 12/02/2026, 7:31:05 AM     LOG [NestMicroservice] Nest microservice successfully started +9ms
+[Nest] 1  - 12/02/2026, 7:45:10 AM     LOG [TenantProvisioningService] Starting tenant provisioning for: ACME
+{"level":"ERROR","timestamp":"2026-12-02T07:45:10.828Z","logger":"kafkajs","message":"[Connection] Response Metadata(key: 3, version: 6)","broker":"kafka:9092","clientId":"tenant-service","error":"This server does not host this topic-partition","correlationId":3,"size":83}
+{"level":"ERROR","timestamp":"2026-12-02T07:45:11.162Z","logger":"kafkajs","message":"[Connection] Response Metadata(key: 3, version: 6)","broker":"kafka:9092","clientId":"tenant-service","error":"This server does not host this topic-partition","correlationId":4,"size":83}
+{"level":"ERROR","timestamp":"2026-12-02T07:45:11.914Z","logger":"kafkajs","message":"[Connection] Response Metadata(key: 3, version: 6)","broker":"kafka:9092","clientId":"tenant-service","error":"This server does not host this topic-partition","correlationId":5,"size":83}
+{"level":"ERROR","timestamp":"2026-12-02T07:45:13.185Z","logger":"kafkajs","message":"[Connection] Response Metadata(key: 3, version: 6)","broker":"kafka:9092","clientId":"tenant-service","error":"This server does not host this topic-partition","correlationId":6,"size":83}
+{"level":"ERROR","timestamp":"2026-12-02T07:45:15.613Z","logger":"kafkajs","message":"[Connection] Response Metadata(key: 3, version: 6)","broker":"kafka:9092","clientId":"tenant-service","error":"This server does not host this topic-partition","correlationId":7,"size":83}
+{"level":"ERROR","timestamp":"2026-12-02T07:45:21.025Z","logger":"kafkajs","message":"[Connection] Response Metadata(key: 3, version: 6)","broker":"kafka:9092","clientId":"tenant-service","error":"This server does not host this topic-partition","correlationId":8,"size":83}
+node:internal/process/promises:394
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+KafkaJSNonRetriableError
+  Caused by: KafkaJSProtocolError: This server does not host this topic-partition
+    at createErrorFromCode (/app/node_modules/kafkajs/src/protocol/error.js:581:10)
+    ... 8 lines matching cause stack trace ...
+    at async Cluster.addMultipleTargetTopics (/app/node_modules/kafkajs/src/cluster/index.js:230:11) {
+  name: 'KafkaJSNumberOfRetriesExceeded',
+  retriable: false,
+  helpUrl: undefined,
+  retryCount: 5,
+  retryTime: 9044,
+  [cause]: KafkaJSProtocolError: This server does not host this topic-partition
+      at createErrorFromCode (/app/node_modules/kafkajs/src/protocol/error.js:581:10)
+      at Object.parse (/app/node_modules/kafkajs/src/protocol/requests/metadata/v0/response.js:55:11)
+      at Connection.send (/app/node_modules/kafkajs/src/network/connection.js:433:35)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async [private:Broker:sendRequest] (/app/node_modules/kafkajs/src/broker/index.js:904:14)
+      at async Broker.metadata (/app/node_modules/kafkajs/src/broker/index.js:177:12)
+      at async /app/node_modules/kafkajs/src/cluster/brokerPool.js:158:25
+      at async /app/node_modules/kafkajs/src/cluster/index.js:111:14
+      at async Cluster.refreshMetadata (/app/node_modules/kafkajs/src/cluster/index.js:172:5)
+      at async Cluster.addMultipleTargetTopics (/app/node_modules/kafkajs/src/cluster/index.js:230:11) {
+    retriable: true,
+    helpUrl: undefined,
+    type: 'UNKNOWN_TOPIC_OR_PARTITION',
+    code: 3,
+    [cause]: undefined
+  }
+}
+
+Node.js v22.23.5
+[Nest] 1  - 12/02/2026, 7:45:22 AM     LOG [NestFactory] Starting Nest application...
+env { port: '5432' }
+[Nest] 1  - 12/02/2026, 7:45:22 AM     LOG [InstanceLoader] TypeOrmModule dependencies initialized +64ms
+[Nest] 1  - 12/02/2026, 7:45:22 AM     LOG [InstanceLoader] KafkaModule dependencies initialized +0ms
+[Nest] 1  - 12/02/2026, 7:45:22 AM     LOG [InstanceLoader] ConfigHostModule dependencies initialized +0ms
+[Nest] 1  - 12/02/2026, 7:45:22 AM     LOG [InstanceLoader] AppModule dependencies initialized +1ms
+[Nest] 1  - 12/02/2026, 7:45:22 AM     LOG [InstanceLoader] ConfigModule dependencies initialized +0ms
+[Nest] 1  - 12/02/2026, 7:45:22 AM     LOG [InstanceLoader] TypeOrmCoreModule dependencies initialized +151ms
+[Nest] 1  - 12/02/2026, 7:45:22 AM     LOG [InstanceLoader] TypeOrmModule dependencies initialized +0ms
+[Nest] 1  - 12/02/2026, 7:45:22 AM     LOG [InstanceLoader] TenantModule dependencies initialized +1ms
+[Nest] 1  - 12/02/2026, 7:45:22 AM     LOG [RoutesResolver] AppController {/}: +11ms
+[Nest] 1  - 12/02/2026, 7:45:22 AM     LOG [RouterExplorer] Mapped {/health, GET} route +6ms
+[Nest] 1  - 12/02/2026, 7:45:22 AM     LOG [RoutesResolver] TenantController {/}: +1ms
+[Nest] 1  - 12/02/2026, 7:45:22 AM     LOG [RouterExplorer] Mapped {/platform/dashboard-metrics, GET} route +1ms
+[Nest] 1  - 12/02/2026, 7:45:22 AM     LOG [RouterExplorer] Mapped {/platform/system-health, GET} route +0ms
+[Nest] 1  - 12/02/2026, 7:45:22 AM     LOG [RouterExplorer] Mapped {/platform/maintenance, GET} route +1ms
+[Nest] 1  - 12/02/2026, 7:45:22 AM     LOG [RouterExplorer] Mapped {/platform/maintenance, POST} route +1ms
+[Nest] 1  - 12/02/2026, 7:45:22 AM     LOG [RouterExplorer] Mapped {/platform/settings, GET} route +0ms
+[Nest] 1  - 12/02/2026, 7:45:22 AM     LOG [RouterExplorer] Mapped {/platform/settings, POST} route +1ms
+[Nest] 1  - 12/02/2026, 7:45:22 AM     LOG [RouterExplorer] Mapped {/, GET} route +0ms
+[Nest] 1  - 12/02/2026, 7:45:22 AM     LOG [RouterExplorer] Mapped {/stats, GET} route +1ms
+[Nest] 1  - 12/02/2026, 7:45:22 AM     LOG [RouterExplorer] Mapped {/create, POST} route +1ms
+[Nest] 1  - 12/02/2026, 7:45:22 AM     LOG [RouterExplorer] Mapped {/domain/:domain, GET} route +1ms
+[Nest] 1  - 12/02/2026, 7:45:22 AM     LOG [RouterExplorer] Mapped {/preferences, GET} route +0ms
+[Nest] 1  - 12/02/2026, 7:45:22 AM     LOG [RouterExplorer] Mapped {/settings/preferences, GET} route +0ms
+[Nest] 1  - 12/02/2026, 7:45:22 AM     LOG [RouterExplorer] Mapped {/preferences, PATCH} route +1ms
+[Nest] 1  - 12/02/2026, 7:45:22 AM     LOG [RouterExplorer] Mapped {/settings/preferences, PATCH} route +0ms
+[Nest] 1  - 12/02/2026, 7:45:22 AM     LOG [RouterExplorer] Mapped {/preferences, POST} route +0ms
+[Nest] 1  - 12/02/2026, 7:45:22 AM     LOG [RouterExplorer] Mapped {/settings/preferences, POST} route +1ms
+[Nest] 1  - 12/02/2026, 7:45:22 AM     LOG [RouterExplorer] Mapped {/:tenantId, GET} route +0ms
+[Nest] 1  - 12/02/2026, 7:45:22 AM     LOG [RouterExplorer] Mapped {/:tenantId/database, GET} route +0ms
+[Nest] 1  - 12/02/2026, 7:45:22 AM     LOG [RouterExplorer] Mapped {/:tenantId, PATCH} route +2ms
+[Nest] 1  - 12/02/2026, 7:45:22 AM     LOG [RouterExplorer] Mapped {/:tenantId/status, PATCH} route +1ms
+[Nest] 1  - 12/02/2026, 7:45:22 AM     LOG [RouterExplorer] Mapped {/:tenantId, DELETE} route +0ms
+{"level":"WARN","timestamp":"2026-12-02T07:45:22.766Z","logger":"kafkajs","message":"KafkaJS v2.0.0 switched default partitioner. To retain the same partitioning behavior as in previous versions, create the producer with the option \"createPartitioner: Partitioners.LegacyPartitioner\". See the migration guide at https://kafka.js.org/docs/migration-guide-v2.0.0#producer-new-default-partitioner for details. Silence this warning by setting the environment variable \"KAFKAJS_NO_PARTITIONER_WARNING=1\""}
+Kafka producer connected
+[Nest] 1  - 12/02/2026, 7:45:22 AM     LOG [NestApplication] Nest application successfully started +26ms
+Tenant service is listening on port 3010
+[Nest] 1  - 12/02/2026, 7:45:22 AM     LOG [ServerKafka] INFO [Consumer] Starting {"timestamp":"2026-12-02T07:45:22.801Z","logger":"kafkajs","groupId":"tenant-consumer-server"}
+[Nest] 1  - 12/02/2026, 7:45:50 AM     LOG [ServerKafka] INFO [ConsumerGroup] Consumer has joined the group {"timestamp":"2026-12-02T07:45:50.566Z","logger":"kafkajs","groupId":"tenant-consumer-server","memberId":"tenant-service-server-2073ae31-36d5-4091-8bc8-8f63740cda8a","leaderId":"tenant-service-server-2073ae31-36d5-4091-8bc8-8f63740cda8a","isLeader":true,"memberAssignment":{},"groupProtocol":"RoundRobinAssigner","duration":27762}
+[Nest] 1  - 12/02/2026, 7:45:50 AM     LOG [NestMicroservice] Nest microservice successfully started +1ms
+[Nest] 1  - 12/02/2026, 12:21:41 PM     LOG [TenantProvisioningService] Starting tenant provisioning for: CFVGHJK
+{"level":"ERROR","timestamp":"2026-12-02T12:21:41.648Z","logger":"kafkajs","message":"[Connection] Response Metadata(key: 3, version: 6)","broker":"kafka:9092","clientId":"tenant-service","error":"This server does not host this topic-partition","correlationId":3,"size":83}
+{"level":"ERROR","timestamp":"2026-12-02T12:21:41.922Z","logger":"kafkajs","message":"[Connection] Response Metadata(key: 3, version: 6)","broker":"kafka:9092","clientId":"tenant-service","error":"This server does not host this topic-partition","correlationId":4,"size":83}
+{"level":"ERROR","timestamp":"2026-12-02T12:21:42.485Z","logger":"kafkajs","message":"[Connection] Response Metadata(key: 3, version: 6)","broker":"kafka:9092","clientId":"tenant-service","error":"This server does not host this topic-partition","correlationId":5,"size":83}
+{"level":"ERROR","timestamp":"2026-12-02T12:21:43.507Z","logger":"kafkajs","message":"[Connection] Response Metadata(key: 3, version: 6)","broker":"kafka:9092","clientId":"tenant-service","error":"This server does not host this topic-partition","correlationId":6,"size":83}
+{"level":"ERROR","timestamp":"2026-12-02T12:21:45.300Z","logger":"kafkajs","message":"[Connection] Response Metadata(key: 3, version: 6)","broker":"kafka:9092","clientId":"tenant-service","error":"This server does not host this topic-partition","correlationId":7,"size":83}
+{"level":"ERROR","timestamp":"2026-12-02T12:21:49.003Z","logger":"kafkajs","message":"[Connection] Response Metadata(key: 3, version: 6)","broker":"kafka:9092","clientId":"tenant-service","error":"This server does not host this topic-partition","correlationId":8,"size":83}
+node:internal/process/promises:394
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+KafkaJSNonRetriableError
+  Caused by: KafkaJSProtocolError: This server does not host this topic-partition
+    at createErrorFromCode (/app/node_modules/kafkajs/src/protocol/error.js:581:10)
+    ... 8 lines matching cause stack trace ...
+    at async Cluster.addMultipleTargetTopics (/app/node_modules/kafkajs/src/cluster/index.js:230:11) {
+  name: 'KafkaJSNumberOfRetriesExceeded',
+  retriable: false,
+  helpUrl: undefined,
+  retryCount: 5,
+  retryTime: 7358,
+  [cause]: KafkaJSProtocolError: This server does not host this topic-partition
+      at createErrorFromCode (/app/node_modules/kafkajs/src/protocol/error.js:581:10)
+      at Object.parse (/app/node_modules/kafkajs/src/protocol/requests/metadata/v0/response.js:55:11)
+      at Connection.send (/app/node_modules/kafkajs/src/network/connection.js:433:35)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async [private:Broker:sendRequest] (/app/node_modules/kafkajs/src/broker/index.js:904:14)
+      at async Broker.metadata (/app/node_modules/kafkajs/src/broker/index.js:177:12)
+      at async /app/node_modules/kafkajs/src/cluster/brokerPool.js:158:25
+      at async /app/node_modules/kafkajs/src/cluster/index.js:111:14
+      at async Cluster.refreshMetadata (/app/node_modules/kafkajs/src/cluster/index.js:172:5)
+      at async Cluster.addMultipleTargetTopics (/app/node_modules/kafkajs/src/cluster/index.js:230:11) {
+    retriable: true,
+    helpUrl: undefined,
+    type: 'UNKNOWN_TOPIC_OR_PARTITION',
+    code: 3,
+    [cause]: undefined
+  }
+}
+
+Node.js v22.23.5
+[Nest] 1  - 12/02/2026, 12:21:51 PM     LOG [NestFactory] Starting Nest application...
+env { port: '5432' }
+[Nest] 1  - 12/02/2026, 12:21:51 PM     LOG [InstanceLoader] TypeOrmModule dependencies initialized +91ms
+[Nest] 1  - 12/02/2026, 12:21:51 PM     LOG [InstanceLoader] KafkaModule dependencies initialized +0ms
+[Nest] 1  - 12/02/2026, 12:21:51 PM     LOG [InstanceLoader] ConfigHostModule dependencies initialized +1ms
+[Nest] 1  - 12/02/2026, 12:21:51 PM     LOG [InstanceLoader] AppModule dependencies initialized +0ms
+[Nest] 1  - 12/02/2026, 12:21:51 PM     LOG [InstanceLoader] ConfigModule dependencies initialized +0ms
+[Nest] 1  - 12/02/2026, 12:21:52 PM     LOG [InstanceLoader] TypeOrmCoreModule dependencies initialized +169ms
+[Nest] 1  - 12/02/2026, 12:21:52 PM     LOG [InstanceLoader] TypeOrmModule dependencies initialized +0ms
+[Nest] 1  - 12/02/2026, 12:21:52 PM     LOG [InstanceLoader] TenantModule dependencies initialized +1ms
+[Nest] 1  - 12/02/2026, 12:21:52 PM     LOG [RoutesResolver] AppController {/}: +14ms
+[Nest] 1  - 12/02/2026, 12:21:52 PM     LOG [RouterExplorer] Mapped {/health, GET} route +6ms
+[Nest] 1  - 12/02/2026, 12:21:52 PM     LOG [RoutesResolver] TenantController {/}: +0ms
+[Nest] 1  - 12/02/2026, 12:21:52 PM     LOG [RouterExplorer] Mapped {/platform/dashboard-metrics, GET} route +1ms
+[Nest] 1  - 12/02/2026, 12:21:52 PM     LOG [RouterExplorer] Mapped {/platform/system-health, GET} route +1ms
+[Nest] 1  - 12/02/2026, 12:21:52 PM     LOG [RouterExplorer] Mapped {/platform/maintenance, GET} route +0ms
+[Nest] 1  - 12/02/2026, 12:21:52 PM     LOG [RouterExplorer] Mapped {/platform/maintenance, POST} route +1ms
+[Nest] 1  - 12/02/2026, 12:21:52 PM     LOG [RouterExplorer] Mapped {/platform/settings, GET} route +1ms
+[Nest] 1  - 12/02/2026, 12:21:52 PM     LOG [RouterExplorer] Mapped {/platform/settings, POST} route +1ms
+[Nest] 1  - 12/02/2026, 12:21:52 PM     LOG [RouterExplorer] Mapped {/, GET} route +0ms
+[Nest] 1  - 12/02/2026, 12:21:52 PM     LOG [RouterExplorer] Mapped {/stats, GET} route +1ms
+[Nest] 1  - 12/02/2026, 12:21:52 PM     LOG [RouterExplorer] Mapped {/create, POST} route +1ms
+[Nest] 1  - 12/02/2026, 12:21:52 PM     LOG [RouterExplorer] Mapped {/domain/:domain, GET} route +1ms
+[Nest] 1  - 12/02/2026, 12:21:52 PM     LOG [RouterExplorer] Mapped {/preferences, GET} route +0ms
+[Nest] 1  - 12/02/2026, 12:21:52 PM     LOG [RouterExplorer] Mapped {/settings/preferences, GET} route +0ms
+[Nest] 1  - 12/02/2026, 12:21:52 PM     LOG [RouterExplorer] Mapped {/preferences, PATCH} route +1ms
+[Nest] 1  - 12/02/2026, 12:21:52 PM     LOG [RouterExplorer] Mapped {/settings/preferences, PATCH} route +0ms
+[Nest] 1  - 12/02/2026, 12:21:52 PM     LOG [RouterExplorer] Mapped {/preferences, POST} route +0ms
+[Nest] 1  - 12/02/2026, 12:21:52 PM     LOG [RouterExplorer] Mapped {/settings/preferences, POST} route +1ms
+[Nest] 1  - 12/02/2026, 12:21:52 PM     LOG [RouterExplorer] Mapped {/:tenantId, GET} route +0ms
+[Nest] 1  - 12/02/2026, 12:21:52 PM     LOG [RouterExplorer] Mapped {/:tenantId/database, GET} route +0ms
+[Nest] 1  - 12/02/2026, 12:21:52 PM     LOG [RouterExplorer] Mapped {/:tenantId, PATCH} route +3ms
+[Nest] 1  - 12/02/2026, 12:21:52 PM     LOG [RouterExplorer] Mapped {/:tenantId/status, PATCH} route +0ms
+[Nest] 1  - 12/02/2026, 12:21:52 PM     LOG [RouterExplorer] Mapped {/:tenantId, DELETE} route +0ms
+{"level":"WARN","timestamp":"2026-12-02T12:21:52.202Z","logger":"kafkajs","message":"KafkaJS v2.0.0 switched default partitioner. To retain the same partitioning behavior as in previous versions, create the producer with the option \"createPartitioner: Partitioners.LegacyPartitioner\". See the migration guide at https://kafka.js.org/docs/migration-guide-v2.0.0#producer-new-default-partitioner for details. Silence this warning by setting the environment variable \"KAFKAJS_NO_PARTITIONER_WARNING=1\""}
+Kafka producer connected
+[Nest] 1  - 12/02/2026, 12:21:52 PM     LOG [NestApplication] Nest application successfully started +37ms
+Tenant service is listening on port 3010
+[Nest] 1  - 12/02/2026, 12:21:52 PM     LOG [ServerKafka] INFO [Consumer] Starting {"timestamp":"2026-12-02T12:21:52.249Z","logger":"kafkajs","groupId":"tenant-consumer-server"}
+[Nest] 1  - 12/02/2026, 12:22:18 PM     LOG [ServerKafka] INFO [ConsumerGroup] Consumer has joined the group {"timestamp":"2026-12-02T12:22:18.416Z","logger":"kafkajs","groupId":"tenant-consumer-server","memberId":"tenant-service-server-128697de-54d8-473e-bb12-050975089f65","leaderId":"tenant-service-server-128697de-54d8-473e-bb12-050975089f65","isLeader":true,"memberAssignment":{},"groupProtocol":"RoundRobinAssigner","duration":26164}
+[Nest] 1  - 12/02/2026, 12:22:18 PM     LOG [NestMicroservice] Nest microservice successfully started +2ms
+[Nest] 1  - 12/02/2026, 1:08:48 PM     LOG [TenantProvisioningService] Starting tenant provisioning for: DFGHJ
+[Nest] 1  - 12/02/2026, 1:08:48 PM   ERROR [TenantProvisioningService] Provisioning error: duplicate key value violates unique constraint "UQ_9a800b3ab2e830b6f39b9ae2180"
+[Nest] 1  - 12/02/2026, 1:09:01 PM     LOG [TenantProvisioningService] Starting tenant provisioning for: DFGHJ
+[Nest] 1  - 12/02/2026, 1:09:01 PM   ERROR [TenantProvisioningService] Provisioning error: duplicate key value violates unique constraint "UQ_9a800b3ab2e830b6f39b9ae2180"
+[Nest] 1  - 12/02/2026, 1:09:08 PM     LOG [TenantProvisioningService] Starting tenant provisioning for: DFGHJ
+[Nest] 1  - 12/02/2026, 1:09:08 PM   ERROR [TenantProvisioningService] Provisioning error: duplicate key value violates unique constraint "UQ_9a800b3ab2e830b6f39b9ae2180"
+[Nest] 1  - 12/02/2026, 1:10:29 PM     LOG [TenantProvisioningService] Starting tenant provisioning for: ACME
+[Nest] 1  - 12/02/2026, 1:10:29 PM   ERROR [TenantProvisioningService] Provisioning error: Tenant with code ACME, email global@gmail.com, or name global already exists
+[Nest] 1  - 12/02/2026, 1:11:05 PM     LOG [TenantProvisioningService] Starting tenant provisioning for: ACME
+[Nest] 1  - 12/02/2026, 1:11:05 PM   ERROR [TenantProvisioningService] Provisioning error: Tenant with code ACME, email global1234@gmail.com, or name globalTechnologySolution already exists
+[Nest] 1  - 12/02/2026, 1:11:09 PM     LOG [TenantProvisioningService] Starting tenant provisioning for: ACME
+[Nest] 1  - 12/02/2026, 1:11:09 PM   ERROR [TenantProvisioningService] Provisioning error: Tenant with code ACME, email global1234@gmail.com, or name globalTechnologySolution already exists
+[Nest] 1  - 12/02/2026, 1:11:36 PM     LOG [TenantProvisioningService] Starting tenant provisioning for: BALCD
+{"level":"ERROR","timestamp":"2026-12-02T13:11:36.714Z","logger":"kafkajs","message":"[Connection] Response Metadata(key: 3, version: 6)","broker":"kafka:9092","clientId":"tenant-service","error":"This server does not host this topic-partition","correlationId":3,"size":83}
+{"level":"ERROR","timestamp":"2026-12-02T13:11:36.966Z","logger":"kafkajs","message":"[Connection] Response Metadata(key: 3, version: 6)","broker":"kafka:9092","clientId":"tenant-service","error":"This server does not host this topic-partition","correlationId":4,"size":83}
+{"level":"ERROR","timestamp":"2026-12-02T13:11:37.415Z","logger":"kafkajs","message":"[Connection] Response Metadata(key: 3, version: 6)","broker":"kafka:9092","clientId":"tenant-service","error":"This server does not host this topic-partition","correlationId":5,"size":83}
+{"level":"ERROR","timestamp":"2026-12-02T13:11:38.179Z","logger":"kafkajs","message":"[Connection] Response Metadata(key: 3, version: 6)","broker":"kafka:9092","clientId":"tenant-service","error":"This server does not host this topic-partition","correlationId":6,"size":83}
+{"level":"ERROR","timestamp":"2026-12-02T13:11:39.732Z","logger":"kafkajs","message":"[Connection] Response Metadata(key: 3, version: 6)","broker":"kafka:9092","clientId":"tenant-service","error":"This server does not host this topic-partition","correlationId":7,"size":83}
+{"level":"ERROR","timestamp":"2026-12-02T13:11:42.676Z","logger":"kafkajs","message":"[Connection] Response Metadata(key: 3, version: 6)","broker":"kafka:9092","clientId":"tenant-service","error":"This server does not host this topic-partition","correlationId":8,"size":83}
+node:internal/process/promises:394
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+KafkaJSNonRetriableError
+  Caused by: KafkaJSProtocolError: This server does not host this topic-partition
+    at createErrorFromCode (/app/node_modules/kafkajs/src/protocol/error.js:581:10)
+    ... 8 lines matching cause stack trace ...
+    at async Cluster.addMultipleTargetTopics (/app/node_modules/kafkajs/src/cluster/index.js:230:11) {
+  name: 'KafkaJSNumberOfRetriesExceeded',
+  retriable: false,
+  helpUrl: undefined,
+  retryCount: 5,
+  retryTime: 6490,
+  [cause]: KafkaJSProtocolError: This server does not host this topic-partition
+      at createErrorFromCode (/app/node_modules/kafkajs/src/protocol/error.js:581:10)
+      at Object.parse (/app/node_modules/kafkajs/src/protocol/requests/metadata/v0/response.js:55:11)
+      at Connection.send (/app/node_modules/kafkajs/src/network/connection.js:433:35)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async [private:Broker:sendRequest] (/app/node_modules/kafkajs/src/broker/index.js:904:14)
+      at async Broker.metadata (/app/node_modules/kafkajs/src/broker/index.js:177:12)
+      at async /app/node_modules/kafkajs/src/cluster/brokerPool.js:158:25
+      at async /app/node_modules/kafkajs/src/cluster/index.js:111:14
+      at async Cluster.refreshMetadata (/app/node_modules/kafkajs/src/cluster/index.js:172:5)
+      at async Cluster.addMultipleTargetTopics (/app/node_modules/kafkajs/src/cluster/index.js:230:11) {
+    retriable: true,
+    helpUrl: undefined,
+    type: 'UNKNOWN_TOPIC_OR_PARTITION',
+    code: 3,
+    [cause]: undefined
+  }
+}
+
+Node.js v22.23.5
+[Nest] 1  - 12/02/2026, 1:11:44 PM     LOG [NestFactory] Starting Nest application...
+env { port: '5432' }
+[Nest] 1  - 12/02/2026, 1:11:44 PM     LOG [InstanceLoader] TypeOrmModule dependencies initialized +58ms
+[Nest] 1  - 12/02/2026, 1:11:44 PM     LOG [InstanceLoader] KafkaModule dependencies initialized +0ms
+[Nest] 1  - 12/02/2026, 1:11:44 PM     LOG [InstanceLoader] ConfigHostModule dependencies initialized +1ms
+[Nest] 1  - 12/02/2026, 1:11:44 PM     LOG [InstanceLoader] AppModule dependencies initialized +0ms
+[Nest] 1  - 12/02/2026, 1:11:44 PM     LOG [InstanceLoader] ConfigModule dependencies initialized +0ms
+[Nest] 1  - 12/02/2026, 1:11:44 PM     LOG [InstanceLoader] TypeOrmCoreModule dependencies initialized +142ms
+[Nest] 1  - 12/02/2026, 1:11:44 PM     LOG [InstanceLoader] TypeOrmModule dependencies initialized +1ms
+[Nest] 1  - 12/02/2026, 1:11:44 PM     LOG [InstanceLoader] TenantModule dependencies initialized +0ms
+[Nest] 1  - 12/02/2026, 1:11:44 PM     LOG [RoutesResolver] AppController {/}: +8ms
+[Nest] 1  - 12/02/2026, 1:11:44 PM     LOG [RouterExplorer] Mapped {/health, GET} route +3ms
+[Nest] 1  - 12/02/2026, 1:11:44 PM     LOG [RoutesResolver] TenantController {/}: +0ms
+[Nest] 1  - 12/02/2026, 1:11:44 PM     LOG [RouterExplorer] Mapped {/platform/dashboard-metrics, GET} route +1ms
+[Nest] 1  - 12/02/2026, 1:11:44 PM     LOG [RouterExplorer] Mapped {/platform/system-health, GET} route +1ms
+[Nest] 1  - 12/02/2026, 1:11:44 PM     LOG [RouterExplorer] Mapped {/platform/maintenance, GET} route +0ms
+[Nest] 1  - 12/02/2026, 1:11:44 PM     LOG [RouterExplorer] Mapped {/platform/maintenance, POST} route +1ms
+[Nest] 1  - 12/02/2026, 1:11:44 PM     LOG [RouterExplorer] Mapped {/platform/settings, GET} route +0ms
+[Nest] 1  - 12/02/2026, 1:11:44 PM     LOG [RouterExplorer] Mapped {/platform/settings, POST} route +1ms
+[Nest] 1  - 12/02/2026, 1:11:44 PM     LOG [RouterExplorer] Mapped {/, GET} route +0ms
+[Nest] 1  - 12/02/2026, 1:11:44 PM     LOG [RouterExplorer] Mapped {/stats, GET} route +1ms
+[Nest] 1  - 12/02/2026, 1:11:44 PM     LOG [RouterExplorer] Mapped {/create, POST} route +0ms
+[Nest] 1  - 12/02/2026, 1:11:44 PM     LOG [RouterExplorer] Mapped {/domain/:domain, GET} route +1ms
+[Nest] 1  - 12/02/2026, 1:11:44 PM     LOG [RouterExplorer] Mapped {/preferences, GET} route +0ms
+[Nest] 1  - 12/02/2026, 1:11:44 PM     LOG [RouterExplorer] Mapped {/settings/preferences, GET} route +1ms
+[Nest] 1  - 12/02/2026, 1:11:44 PM     LOG [RouterExplorer] Mapped {/preferences, PATCH} route +0ms
+[Nest] 1  - 12/02/2026, 1:11:44 PM     LOG [RouterExplorer] Mapped {/settings/preferences, PATCH} route +0ms
+[Nest] 1  - 12/02/2026, 1:11:44 PM     LOG [RouterExplorer] Mapped {/preferences, POST} route +0ms
+[Nest] 1  - 12/02/2026, 1:11:44 PM     LOG [RouterExplorer] Mapped {/settings/preferences, POST} route +1ms
+[Nest] 1  - 12/02/2026, 1:11:44 PM     LOG [RouterExplorer] Mapped {/:tenantId, GET} route +0ms
+[Nest] 1  - 12/02/2026, 1:11:44 PM     LOG [RouterExplorer] Mapped {/:tenantId/database, GET} route +0ms
+[Nest] 1  - 12/02/2026, 1:11:44 PM     LOG [RouterExplorer] Mapped {/:tenantId, PATCH} route +1ms
+[Nest] 1  - 12/02/2026, 1:11:44 PM     LOG [RouterExplorer] Mapped {/:tenantId/status, PATCH} route +0ms
+[Nest] 1  - 12/02/2026, 1:11:44 PM     LOG [RouterExplorer] Mapped {/:tenantId, DELETE} route +1ms
+{"level":"WARN","timestamp":"2026-12-02T13:11:44.470Z","logger":"kafkajs","message":"KafkaJS v2.0.0 switched default partitioner. To retain the same partitioning behavior as in previous versions, create the producer with the option \"createPartitioner: Partitioners.LegacyPartitioner\". See the migration guide at https://kafka.js.org/docs/migration-guide-v2.0.0#producer-new-default-partitioner for details. Silence this warning by setting the environment variable \"KAFKAJS_NO_PARTITIONER_WARNING=1\""}
+Kafka producer connected
+[Nest] 1  - 12/02/2026, 1:11:44 PM     LOG [NestApplication] Nest application successfully started +25ms
+Tenant service is listening on port 3010
+[Nest] 1  - 12/02/2026, 1:11:44 PM     LOG [ServerKafka] INFO [Consumer] Starting {"timestamp":"2026-12-02T13:11:44.502Z","logger":"kafkajs","groupId":"tenant-consumer-server"}
+[Nest] 1  - 12/02/2026, 1:12:08 PM     LOG [ServerKafka] INFO [ConsumerGroup] Consumer has joined the group {"timestamp":"2026-12-02T13:12:08.981Z","logger":"kafkajs","groupId":"tenant-consumer-server","memberId":"tenant-service-server-fd0b229d-039e-411c-9705-ad64a51ba606","leaderId":"tenant-service-server-fd0b229d-039e-411c-9705-ad64a51ba606","isLeader":true,"memberAssignment":{},"groupProtocol":"RoundRobinAssigner","duration":24477}
+[Nest] 1  - 12/02/2026, 1:12:08 PM     LOG [NestMicroservice] Nest microservice successfully started +2ms
+[Nest] 1  - 12/02/2026, 1:12:33 PM     LOG [TenantProvisioningService] Starting tenant provisioning for: BALCD
+[Nest] 1  - 12/02/2026, 1:12:33 PM   ERROR [TenantProvisioningService] Provisioning error: Tenant with code BALCD, email global1234@gmail.com, or name globalTechnologySolution already exists
+[Nest] 1  - 12/02/2026, 1:15:33 PM     LOG [TenantProvisioningService] Starting tenant provisioning for: BALCD
+[Nest] 1  - 12/02/2026, 1:15:33 PM   ERROR [TenantProvisioningService] Provisioning error: Tenant with code BALCD, email global1234@gmail.com, or name globalTechnologySolution already exists
+[Nest] 1  - 12/02/2026, 1:16:01 PM     LOG [TenantProvisioningService] Starting tenant provisioning for: GTSP
+[Nest] 1  - 12/02/2026, 1:16:01 PM   ERROR [TenantProvisioningService] Provisioning error: Tenant with code GTSP, email global1234@gmail.com, or name globalTechnologySolutionPvtLimited already exists
+[Nest] 1  - 12/02/2026, 1:16:27 PM     LOG [TenantProvisioningService] Starting tenant provisioning for: GTSP
+[Nest] 1  - 12/02/2026, 1:16:27 PM   ERROR [TenantProvisioningService] Provisioning error: duplicate key value violates unique constraint "UQ_9a800b3ab2e830b6f39b9ae2180"
+[Nest] 1  - 12/02/2026, 1:17:33 PM     LOG [TenantProvisioningService] Starting tenant provisioning for: GTSP
+{"level":"ERROR","timestamp":"2026-12-02T13:17:34.173Z","logger":"kafkajs","message":"[Connection] Response Metadata(key: 3, version: 6)","broker":"kafka:9092","clientId":"tenant-service","error":"This server does not host this topic-partition","correlationId":3,"size":83}
+{"level":"ERROR","timestamp":"2026-12-02T13:17:34.520Z","logger":"kafkajs","message":"[Connection] Response Metadata(key: 3, version: 6)","broker":"kafka:9092","clientId":"tenant-service","error":"This server does not host this topic-partition","correlationId":4,"size":83}
+{"level":"ERROR","timestamp":"2026-12-02T13:17:35.249Z","logger":"kafkajs","message":"[Connection] Response Metadata(key: 3, version: 6)","broker":"kafka:9092","clientId":"tenant-service","error":"This server does not host this topic-partition","correlationId":5,"size":83}
+{"level":"ERROR","timestamp":"2026-12-02T13:17:36.565Z","logger":"kafkajs","message":"[Connection] Response Metadata(key: 3, version: 6)","broker":"kafka:9092","clientId":"tenant-service","error":"This server does not host this topic-partition","correlationId":6,"size":83}
+{"level":"ERROR","timestamp":"2026-12-02T13:17:38.795Z","logger":"kafkajs","message":"[Connection] Response Metadata(key: 3, version: 6)","broker":"kafka:9092","clientId":"tenant-service","error":"This server does not host this topic-partition","correlationId":7,"size":83}
+{"level":"ERROR","timestamp":"2026-12-02T13:17:44.051Z","logger":"kafkajs","message":"[Connection] Response Metadata(key: 3, version: 6)","broker":"kafka:9092","clientId":"tenant-service","error":"This server does not host this topic-partition","correlationId":8,"size":83}
+node:internal/process/promises:394
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+KafkaJSNonRetriableError
+  Caused by: KafkaJSProtocolError: This server does not host this topic-partition
+    at createErrorFromCode (/app/node_modules/kafkajs/src/protocol/error.js:581:10)
+    ... 8 lines matching cause stack trace ...
+    at async Cluster.addMultipleTargetTopics (/app/node_modules/kafkajs/src/cluster/index.js:230:11) {
+  name: 'KafkaJSNumberOfRetriesExceeded',
+  retriable: false,
+  helpUrl: undefined,
+  retryCount: 5,
+  retryTime: 10522,
+  [cause]: KafkaJSProtocolError: This server does not host this topic-partition
+      at createErrorFromCode (/app/node_modules/kafkajs/src/protocol/error.js:581:10)
+      at Object.parse (/app/node_modules/kafkajs/src/protocol/requests/metadata/v0/response.js:55:11)
+      at Connection.send (/app/node_modules/kafkajs/src/network/connection.js:433:35)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async [private:Broker:sendRequest] (/app/node_modules/kafkajs/src/broker/index.js:904:14)
+      at async Broker.metadata (/app/node_modules/kafkajs/src/broker/index.js:177:12)
+      at async /app/node_modules/kafkajs/src/cluster/brokerPool.js:158:25
+      at async /app/node_modules/kafkajs/src/cluster/index.js:111:14
+      at async Cluster.refreshMetadata (/app/node_modules/kafkajs/src/cluster/index.js:172:5)
+      at async Cluster.addMultipleTargetTopics (/app/node_modules/kafkajs/src/cluster/index.js:230:11) {
+    retriable: true,
+    helpUrl: undefined,
+    type: 'UNKNOWN_TOPIC_OR_PARTITION',
+    code: 3,
+    [cause]: undefined
+  }
+}
+
+Node.js v22.23.5
+[Nest] 1  - 12/02/2026, 1:17:45 PM     LOG [NestFactory] Starting Nest application...
+env { port: '5432' }
+[Nest] 1  - 12/02/2026, 1:17:45 PM     LOG [InstanceLoader] TypeOrmModule dependencies initialized +63ms
+[Nest] 1  - 12/02/2026, 1:17:45 PM     LOG [InstanceLoader] KafkaModule dependencies initialized +0ms
+[Nest] 1  - 12/02/2026, 1:17:45 PM     LOG [InstanceLoader] ConfigHostModule dependencies initialized +0ms
+[Nest] 1  - 12/02/2026, 1:17:45 PM     LOG [InstanceLoader] AppModule dependencies initialized +1ms
+[Nest] 1  - 12/02/2026, 1:17:45 PM     LOG [InstanceLoader] ConfigModule dependencies initialized +0ms
+[Nest] 1  - 12/02/2026, 1:17:45 PM     LOG [InstanceLoader] TypeOrmCoreModule dependencies initialized +141ms
+[Nest] 1  - 12/02/2026, 1:17:45 PM     LOG [InstanceLoader] TypeOrmModule dependencies initialized +0ms
+[Nest] 1  - 12/02/2026, 1:17:45 PM     LOG [InstanceLoader] TenantModule dependencies initialized +0ms
+[Nest] 1  - 12/02/2026, 1:17:45 PM     LOG [RoutesResolver] AppController {/}: +7ms
+[Nest] 1  - 12/02/2026, 1:17:45 PM     LOG [RouterExplorer] Mapped {/health, GET} route +4ms
+[Nest] 1  - 12/02/2026, 1:17:45 PM     LOG [RoutesResolver] TenantController {/}: +0ms
+[Nest] 1  - 12/02/2026, 1:17:45 PM     LOG [RouterExplorer] Mapped {/platform/dashboard-metrics, GET} route +1ms
+[Nest] 1  - 12/02/2026, 1:17:45 PM     LOG [RouterExplorer] Mapped {/platform/system-health, GET} route +0ms
+[Nest] 1  - 12/02/2026, 1:17:45 PM     LOG [RouterExplorer] Mapped {/platform/maintenance, GET} route +0ms
+[Nest] 1  - 12/02/2026, 1:17:45 PM     LOG [RouterExplorer] Mapped {/platform/maintenance, POST} route +1ms
+[Nest] 1  - 12/02/2026, 1:17:45 PM     LOG [RouterExplorer] Mapped {/platform/settings, GET} route +1ms
+[Nest] 1  - 12/02/2026, 1:17:45 PM     LOG [RouterExplorer] Mapped {/platform/settings, POST} route +0ms
+[Nest] 1  - 12/02/2026, 1:17:45 PM     LOG [RouterExplorer] Mapped {/, GET} route +0ms
+[Nest] 1  - 12/02/2026, 1:17:45 PM     LOG [RouterExplorer] Mapped {/stats, GET} route +1ms
+[Nest] 1  - 12/02/2026, 1:17:45 PM     LOG [RouterExplorer] Mapped {/create, POST} route +0ms
+[Nest] 1  - 12/02/2026, 1:17:45 PM     LOG [RouterExplorer] Mapped {/domain/:domain, GET} route +1ms
+[Nest] 1  - 12/02/2026, 1:17:45 PM     LOG [RouterExplorer] Mapped {/preferences, GET} route +1ms
+[Nest] 1  - 12/02/2026, 1:17:45 PM     LOG [RouterExplorer] Mapped {/settings/preferences, GET} route +0ms
+[Nest] 1  - 12/02/2026, 1:17:45 PM     LOG [RouterExplorer] Mapped {/preferences, PATCH} route +0ms
+[Nest] 1  - 12/02/2026, 1:17:45 PM     LOG [RouterExplorer] Mapped {/settings/preferences, PATCH} route +1ms
+[Nest] 1  - 12/02/2026, 1:17:45 PM     LOG [RouterExplorer] Mapped {/preferences, POST} route +0ms
+[Nest] 1  - 12/02/2026, 1:17:45 PM     LOG [RouterExplorer] Mapped {/settings/preferences, POST} route +0ms
+[Nest] 1  - 12/02/2026, 1:17:45 PM     LOG [RouterExplorer] Mapped {/:tenantId, GET} route +0ms
+[Nest] 1  - 12/02/2026, 1:17:45 PM     LOG [RouterExplorer] Mapped {/:tenantId/database, GET} route +1ms
+[Nest] 1  - 12/02/2026, 1:17:45 PM     LOG [RouterExplorer] Mapped {/:tenantId, PATCH} route +0ms
+[Nest] 1  - 12/02/2026, 1:17:45 PM     LOG [RouterExplorer] Mapped {/:tenantId/status, PATCH} route +1ms
+[Nest] 1  - 12/02/2026, 1:17:45 PM     LOG [RouterExplorer] Mapped {/:tenantId, DELETE} route +0ms
+{"level":"WARN","timestamp":"2026-12-02T13:17:45.725Z","logger":"kafkajs","message":"KafkaJS v2.0.0 switched default partitioner. To retain the same partitioning behavior as in previous versions, create the producer with the option \"createPartitioner: Partitioners.LegacyPartitioner\". See the migration guide at https://kafka.js.org/docs/migration-guide-v2.0.0#producer-new-default-partitioner for details. Silence this warning by setting the environment variable \"KAFKAJS_NO_PARTITIONER_WARNING=1\""}
+Kafka producer connected
+[Nest] 1  - 12/02/2026, 1:17:45 PM     LOG [NestApplication] Nest application successfully started +24ms
+Tenant service is listening on port 3010
+[Nest] 1  - 12/02/2026, 1:17:45 PM     LOG [ServerKafka] INFO [Consumer] Starting {"timestamp":"2026-12-02T13:17:45.756Z","logger":"kafkajs","groupId":"tenant-consumer-server"}
+[Nest] 1  - 12/02/2026, 1:18:09 PM     LOG [ServerKafka] INFO [ConsumerGroup] Consumer has joined the group {"timestamp":"2026-12-02T13:18:09.064Z","logger":"kafkajs","groupId":"tenant-consumer-server","memberId":"tenant-service-server-10ca34b9-34f0-4741-9ad2-490d64b44993","leaderId":"tenant-service-server-10ca34b9-34f0-4741-9ad2-490d64b44993","isLeader":true,"memberAssignment":{},"groupProtocol":"RoundRobinAssigner","duration":23306}
+[Nest] 1  - 12/02/2026, 1:18:09 PM     LOG [NestMicroservice] Nest microservice successfully started +1ms
