@@ -1,0 +1,19 @@
+docker exec -it hrms_postgres psql -U postgres -d postgres -c "select (select count() from plans) plans, (select count() from plan_versions) versions, (select count() from plan_features) rules, (select count() from features) features, (select count() from roles) roles, (select count() from tenant_roles) tenant_roles;"
+➕
+admin@hrms.com doesn't exist in this database, so the HR panel has no account to match. It's not a password problem or a deployment fault.
+
+	•	The HR panel only logs in tenant users, and tenant_users is empty in every database.
+	•	The 6 accounts that do exist (superadmin@hrms.com and the others) are platform admins. They work on the super admin panel but not the HR panel.
+To fix it, someone has to create the user
+curl -s -X POST http://localhost:3003/tenant/create-user \
+  -H "Content-Type: application/json" \
+  -d '{
+    "email": "admin@hrms.com",
+    "password": "CHOOSE_A_STRONGER_PASSWORD",
+    "tenantId": "801845e9-442b-4524-a76c-8926cd9aa2bc",
+    "dbName": "postgres",
+    "role": "TENANT_OWNER",
+    "firstName": "HR",
+    "lastName": "Admin",
+    "designation": "Tenant Owner"
+  }'
